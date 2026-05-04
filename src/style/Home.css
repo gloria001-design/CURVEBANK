@@ -1,0 +1,126 @@
+main {
+  width: 100%;
+  height: 90vh;
+  /* background-color: aqua; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+.body {
+  width: 70%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+.section1 {
+  width: 60%;
+  height: 80%;
+  background-color: white;
+  border-radius: 20px;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+  gap: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  input {
+    width: 400px;
+    height: 30px;
+    border: none;
+    outline: none;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    padding-left: 20px;
+  }
+  .funds {
+    width: 90%;
+    height: 90%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    .card {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+    }
+    /* background-color: yellowgreen; */
+
+    select {
+      width: 400px;
+      height: 30px;
+      border: none;
+      outline: none;
+      box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    }
+  }
+  .send {
+    width: 400px;
+    height: 40px;
+    background-color: blue;
+    color: white;
+    border: none;
+    outline: none;
+    cursor: pointer;
+  }
+}
+.holder2 {
+  width: 50%;
+  height: 70%;
+  /* background: white; */
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.box1 {
+  /* background-color: green; */
+  width: 100%;
+  height: 40%;
+  border-radius: 10px;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  .text {
+    color: black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    p {
+      color: black;
+      /* border-bottom: 1px solid gray; */
+    }
+  }
+  h1 {
+    font-size: 40px;
+    color: blue;
+  }
+}
+.box2 {
+  /* background-color: green; */
+  width: 100%;
+  height: 40%;
+  border-radius: 10px;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+  .two {
+    /* color: black; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* justify-content: space-between; */
+    gap: 1rem;
+    h1 {
+      border-bottom: 2px solid grey;
+    }
+  }
+}
+.div {
+  width: 90%;
+  display: flex;
+  justify-content: space-between;
+}
